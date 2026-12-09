@@ -1,5 +1,4 @@
 /*Nova Stuff*/
-
 :root {
   --chrome-window-gap: 0 !important;
   --chrome-block-radius: 0 !important;
@@ -12,7 +11,6 @@
 #navigator-toolbox { margin: 0 !important; border-radius: 4px !important;}
 #tabbrowser-tabbox { border-radius: 4px !important;}
 #nav-bar { border-top: none !important;}
-
 :root {
   --toolbarbutton-border-radius: 4px !important;
   --tab-border-radius: 4px !important;
@@ -58,7 +56,6 @@
   --toolbar-field-border-color: transparent !important;
   --toolbar-field-border-color-focus: color-mix(in srgb, var(--focus-outline-color) 50%, transparent) !important;
   --toolbar-field-text-color: light-dark(#15141a, #fbfbfe) !important;
-  --toolbar-field-text-color-focus: light-dark(#000000, #fbfbfe) !important;
   --panel-background-color: light-dark(#ffffff, rgb(66, 65, 77)) !important;
   --toolbarbutton-background-color-hover: color-mix(in srgb, currentColor 17%, transparent) !important;
   --toolbarbutton-background-color-active: color-mix(in srgb, currentColor 30%, transparent) !important;
@@ -69,61 +66,80 @@
   --tab-selected-textcolor: light-dark(rgb(21, 20, 26), #ffffff) !important;
   --tab-border-color-selected-leading: transparent !important;
   --tab-border-color-selected-trailing: transparent !important;}
-
 /*End Of Nova Stuff*/
 
+
+
+#statuspanel-label {
+margin-left: 18px !important;
+margin-bottom: 18px !important;
+border-color: #313131 !important;
+border-radius: 6px !important;}
+
+
+
 /* Main Window Curved Corners */
-main-window:has(#navigator-toolbox[style=""]) .browserStack>browser, :not([sizemode="fullscreen"]) .browserStack>browser{border-radius: 12px !important; margin: 12px !important}
+main-window:has(#navigator-toolbox[style=""]) .browserStack>browser, :not([sizemode="fullscreen"]) .browserStack>browser{border-radius: 12px !important; margin: 12px !important;}
 
 /*Sidebar Optimization*/
 main-window:has(#navigator-toolbox[style=""]) .browserStack>browser, :not([sizemode="fullscreen"]) .browserStack {background-color: #383838 !important;}
-#sidebar { margin-top: 6px !important;}
-#sidebar { margin-right: 14px !important;}
-#sidebar { margin-left: 6px !important;}
-#sidebar { outline: 0px  !important;}
-#sidebar { background-color: #313131 !important; }
-#sidebar-box { background-color: #383838 !important;}
+#sidebar {
+border-radius: 12px !important;
+margin-top: 12px !important;
+margin-bottom: 5px !important;
+margin-right: 2px !important;
+margin-left: 6px !important;
+outline: 0px  !important;
+background-color: #313131 !important;
+box-shadow: none !important; }
+#sidebar-box {
+background-color: #383838 !important; }
+#search-box, #searchFilter, input:not(#urlbar-input){
+background-color: #282828 !important;}
+.browserContainer {
+box-shadow: none !important;}
 
 /* Tab bar */
 #navigator-toolbox {
-    border: 0px !important;}
+border: 0px !important;}
 #TabsToolbar {
-    min-height: 48px !important;
-    margin-left: 600px !important;
-    padding-left: 30px !important;
-    margin-bottom: 22px !important;}
+min-height: 48px !important;
+margin-left: 600px !important;
+padding-left: 30px !important;
+margin-bottom: 22px !important;}
 /* Nav bar*/
 #nav-bar {
-    width: 620px !important;
-    min-height: 38px !important;
-    background: transparent !important;
-    margin-left: 6px !important;
-    margin-right: 80vw !important;
-    margin-top: -64px !important;}
-
-#urlbar-container {max-width: 350px !important;}
-
+width: 620px !important;
+min-height: 38px !important;
+background: transparent !important;
+margin-left: 6px !important;
+margin-right: 80vw !important;
+margin-top: -64px !important;}
+#urlbar-container {
+max-width: 350px !important;}
 #urlbar-input::selection,
 .urlbar-input::selection,
 .searchbar-textbox::selection,
 #urlbar-input:not(:focus)::selection,
 .urlbar-input:not(:focus)::selection,
 .searchbar-textbox:not(:focus-within)::selection {
-  background-color: #2E7183 !important;
-  color: #ffffff !important;}
+background-color: #2E7183 !important;
+color: #ffffff !important;}
 #navigator-toolbox {
-  margin: 0 !important;
-  border: none !important;
-  border-radius: 0 !important;}
+margin: 0 !important;
+border: none !important;
+border-radius: 0 !important;}
 #browser {
-  padding: 0 !important;
-  gap: 0 !important;
-  border-radius: 0 !important;}
+padding: 0 !important;
+gap: 0 !important;
+border-radius: 0 !important;}
 .chrome-block,
 #tabbrowser-tabpanels> :not(.split-view-panel) .browserContainer {
-  border: none !important;  border-radius: 0 !important;}
-#tabbrowser-tabbox { border-radius: 0 !important;}
-#nav-bar { border-top: none !important;}
+border: none !important;  border-radius: 0 !important;}
+#tabbrowser-tabbox {
+border-radius: 0 !important;}
+#nav-bar {
+border-top: none !important;}
 
 /* Select Colors */
 :root,
@@ -143,16 +159,16 @@ window {
  --focus-outline-color: #3584E4 !important;
  --in-content-link-color: #3584E4 !important;}
 ::selection {
-    color: White !important;
-    background: #3584E4 !important;}
+color: White !important;
+background: #3584E4 !important;}
 menuitem:hover,
 menupopup > menu:hover,
 menupopup > menucaption:hover  {
-  background-color: #3584E4 !important;}
+background-color: #3584E4 !important;}
 #appMenu-popup toolbarbutton.subviewbutton:not([disabled],
 [open],
 :active):is(:hover) {
-  background-color: #3584E4 !important;}
+background-color: #3584E4 !important;}
 /* This changes the color when hovering over items of some right click context menus */
 menubar > menu[_moz-menuactive="true"],
 menupopup > menu[_moz-menuactive="true"],
@@ -170,48 +186,54 @@ background-color: #3584E4 !important;}
 #placesView treechildren::-moz-tree-cell-text(hover) {
 color: white !important;}
 .sidebar-placesTreechildren::-moz-tree-cell(selected, focus){
-  background-color: #3584E4 !important;}
-
+background-color: #3584E4 !important;}
+  
+/* Fix customization view */
+#customization-panelWrapper {display: none !important; }
+/*Full-Screen Slide Animation*/
+#navigator-toolbox { transition: all .5s !important; }
+#navigator-toolbox:hover { transition: .5s ease-out 1s !important; }
+#fullscreen-warning { display: none !important; }
 /* Prevent Urlbar Overflow On Narrow Windows */
 @media screen and (max-width: 300px){
 #urlbar-container{
-  flex-shrink: 1 !important;}}
+flex-shrink: 1 !important;}}
 #navigator-toolbox > #nav-bar{
-  margin-right:calc(100vw - var(--uc-navigationbar-width));
-  margin-top: calc(0px - var(--uc-toolbar-height));}
+margin-right:calc(100vw - var(--uc-navigationbar-width));
+margin-top: calc(0px - var(--uc-toolbar-height));}
 
 /* Simplifying interface */
 #nav-bar {
-  background: none !important;
-  box-shadow: none !important;}
+background: none !important;
+box-shadow: none !important;}
 /* Hide Tab Border In Active Tab */
 .tab-background{
-  outline: none !important;
-  box-shadow: none !important;}
+outline: none !important;
+box-shadow: none !important;}
 .tab-background[selected]{
-  background: #535353 !important}
+background: #535353 !important}
 /*Urlbar Selected No Border*/  
 #urlbar[focused] .urlbar-background{
-  outline: none !important;} 
+outline: none !important;} 
 /* Top Bar Color */
 #toolbar-menubar, #TabsToolbar, #navigator-toolbox {
-  background-color: #3f3f3f !important;}
+background-color: #3f3f3f !important;}
 .urlbar-background {
-  border-radius: 4px !important;
-  background-color: #313131 !important;}
+border-radius: 4px !important;
+background-color: #313131 !important;}
 #urlbar-input {color: #fff !important;}
 /* Nav Bar*/
 #nav-bar {
-  border-radius: 4px !important;
-  background-color: #383838 !important;
-  color: #363844 !important;}
-  
+border-radius: 4px !important;
+background-color: #383838 !important;
+color: #363844 !important;}
+
 #navigator-toolbox { --tabs-border-color: transparent !important; }
 /* More Bottom Margin For Nav Bar */
 #nav-bar {margin-bottom: 5px !important;}
 /* Input Text Run-On */
 #urlbar-input-container {
-  margin-left: -2px !important;}
+margin-left: -2px !important;}
 
 /* Standard folder -- in Sidebar, Library, Add/Edit Bookmark dialog */
 :-moz-any(
@@ -220,67 +242,52 @@ color: white !important;}
 #placesList) treechildren::-moz-tree-image(container), 
 #editBMPanel_folderMenuList > .menulist-label-box > .menulist-icon,
 #editBMPanel_folderMenuList menupopup menuitem img.menu-icon {
-  list-style-image: url("folder.png") !important;}
+list-style-image: url("folder.png") !important;}
 /* Standard Folder - Open */
 :-moz-any(#PlacesToolbar, #BMB_bookmarksPopup, #bookmarksMenu)
-  .bookmark-item[container="true"]:not([query="true"], [tagContainer], [dayContainer])[open="true"],
+.bookmark-item[container="true"]:not([query="true"], [tagContainer], [dayContainer])[open="true"],
 :-moz-any(#bookmarks-view, #historyTree, #editBMPanel_folderTree, #placesList, #placeContent)
-  treechildren::-moz-tree-image(title, container, open) {
-  list-style-image: url("folderopen.png") !important;}
+treechildren::-moz-tree-image(title, container, open) {
+list-style-image: url("folderopen.png") !important;}
 
 /* New Tab Icon */
 .tabbrowser-tab[label="New Tab"] .tab-icon-image {
-  content: url("dot.png") !important;}
+content: url("dot.png") !important;}
 /* Remove Tab Close Button - For Close Middle-Click */
 .tab-close-button{ display: none !important;}
 
-/* Fix customization view */
-#customization-panelWrapper {display: none !important; }
-
-/*Full-Screen Slide Animation*/
-#navigator-toolbox { transition: all .5s !important; }
-#navigator-toolbox:hover { transition: .5s ease-out 1s !important; }
-#fullscreen-warning { display: none !important; }
 /* Keep site icon visible on hover */
 .tabbrowser-tab:hover .tab-icon-stack:not([pinned], [sharing], [crashed]):is([soundplaying], [muted]) > :not(.tab-icon-overlay), 
 /* for site icon with Compact density */
 :root[uidensity="compact"] .tab-icon-stack:not([pinned], [sharing], [crashed]):is([soundplaying], [muted]) > :not(.tab-icon-overlay) {
-  opacity: 1 !important; /* overrides full transparency with full opacity */}
+opacity: 1 !important; /* overrides full transparency with full opacity */}
 
 /* Inactive Tabs Width */
 .tabbrowser-tab[fadein]:not([selected]):not([pinned]) {
-  max-width: 3.6em !important;
-  min-width: 3.6em !important;}
+max-width: 3.6em !important;
+min-width: 3.6em !important;}
 /* Active Tab Width */
 .tabbrowser-tab[selected][fadein]:not([pinned]) {
-  max-width: 10em !important;
-  min-width: 10em !important;}
+max-width: 10em !important;
+min-width: 10em !important;}
 .tabbrowser-tab [selected="true"] {
-  background-color: #2C2C2C !important;}
+background-color: #2C2C2C !important;}
 /* Removes Space Before Tabs */
 .titlebar-spacer[type="pre-tabs"]{
-  display: none !important;}
+display: none !important;}
 
 /*Unified Extensions Menu Compact */
-#unified-extensions-view {
-  --uei-icon-size: 24px;}
-#unified-extensions-view {
- max-width: 300px !important;}
-.unified-extensions-item-menu-button.subviewbutton > .toolbarbutton-icon {
- padding: 4px !important;}
-#unified-extensions-panel .unified-extensions-header {
- display: none !important;}
+#unified-extensions-view { --uei-icon-size: 24px; }
+#unified-extensions-view { max-width: 300px !important; }
+.unified-extensions-item-menu-button.subviewbutton > .toolbarbutton-icon { padding: 4px !important; }
+#unified-extensions-panel .unified-extensions-header { display: none !important; }
 #unified-extensions-view .panel-header,
 #unified-extensions-view .panel-header + toolbarseparator,
-#unified-extensions-view .panel-subview-body + toolbarseparator {
- display: none !important;}
-#unified-extensions-manage-extensions {
- display: none !important;}
-.unified-extensions-item-message-deck{
-  display: none}
+#unified-extensions-view .panel-subview-body + toolbarseparator { display: none !important; }
+#unified-extensions-manage-extensions { display: none !important; }
+.unified-extensions-item-message-deck{ display: none }
 
-
-/* Find Bar on top of page */
+/* Find Bar*/
 .browserContainer > findbar {
  order:-1 !important; /*113*/
  border-top: none !important;
@@ -306,38 +313,38 @@ color: white !important;}
 #context-bookmarkpage image,
 #context-navigation,
 #context-sep-navigation {
-  display:none !important;}
+display:none !important;}
 
 /*Caption Button Island*/  
 .titlebar-min > .toolbarbutton-icon{
-  border-radius: .5rem 0 0 .5rem !important;
-  margin-right: -13px !important;}
+border-radius: .5rem 0 0 .5rem !important;
+margin-right: -13px !important;}
 .titlebar-restore > .toolbarbutton-icon{
-  border-radius: 0px !important;}   
+border-radius: 0px !important;}   
 .titlebar-max > .toolbarbutton-icon{
-  border-radius: 0px !important;}
+border-radius: 0px !important;}
 .titlebar-close > .toolbarbutton-icon{
-  border-radius: 0 .5rem .5rem 0 !important;
-  margin-left: -13px !important;
-  margin-right: 2px !important;}
+border-radius: 0 .5rem .5rem 0 !important;
+margin-left: -13px !important;
+margin-right: 2px !important;}
 /* Close Button Recolored */
 .titlebar-button.titlebar-close {
-  color: #ff666d !important;}
+color: #ff666d !important;}
  
- .toolbarbutton-icon {margin-top:
-  4px !important;}
- .titlebar-min > .toolbarbutton-icon{
-  height: 30px !important;
-  width: 32px !important;}
- .titlebar-restore > .toolbarbutton-icon{
-  height: 30px !important;
-  width: 32px !important;}
- .titlebar-max > .toolbarbutton-icon{
-  height: 30px !important;
-  width: 32px !important;}
- .titlebar-close > .toolbarbutton-icon{
-  height: 30px !important;
-  width: 40px !important;}
+.toolbarbutton-icon {margin-top:
+4px !important;}
+.titlebar-min > .toolbarbutton-icon{
+height: 30px !important;
+width: 32px !important;}
+.titlebar-restore > .toolbarbutton-icon{
+height: 30px !important;
+width: 32px !important;}
+.titlebar-max > .toolbarbutton-icon{
+height: 30px !important;
+width: 32px !important;}
+.titlebar-close > .toolbarbutton-icon{
+height: 30px !important;
+width: 40px !important;}
 
 /*Faviconize Tabs*/
 .tabbrowser-tab:not([selected]) label {display: none !important;}
@@ -357,16 +364,16 @@ min-width: 40px !important;}
 #PanelUI-button,
 #customization-panel-container,
 #customization-panelWrapper .panel-arrow {order: -1;
-  margin-right: -2px !important;
-  margin-left: 10px !important;}
+margin-right: -2px !important;
+margin-left: 10px !important;}
 /* Panel Button Image */
 #PanelUI-menu-button {
 list-style-image: url("Firefox.png") !important;}
 #PanelUI-menu-button > .toolbarbutton-badge-stack {padding: 2px !important;}
 :root[uidensity="touch"] #PanelUI-menu-button > .toolbarbutton-badge-stack {padding: 5px !important;}
 #PanelUI-menu-button > .toolbarbutton-badge-stack > .toolbarbutton-icon {width: 24px !important;}
-#PanelUI-menu-button > .toolbarbutton-badge-stack {margin-right: -8px !important;}
-#PanelUI-menu-button > .toolbarbutton-badge-stack {margin-left: -2px !important;}
+#PanelUI-menu-button > .toolbarbutton-badge-stack {margin-right: -2px !important;}
+#PanelUI-menu-button > .toolbarbutton-badge-stack {margin-left: 0px !important;}
 #PanelUI-menu-button > .toolbarbutton-badge-stack {margin-top: 0px !important;}
 
 /* Remove Sidebar Header & Splitter*/
@@ -376,23 +383,25 @@ list-style-image: url("Firefox.png") !important;}
 .sidebar-panel input:focus,
 #search-box:focus,
 input:focus {
-  outline: none !important;
-  box-shadow: none !important;}
+outline: none !important;
+box-shadow: none !important;}
 /* Remove Sidebar Search Bar Outline */
 #search-box,
 input {
-  border: none !important;
-  border-radius: 4px !important;
-  background-color: #383838 !important;}
+border: none !important;
+border-radius: 4px !important;
+background-color: #313131 !important;}
+
+
 /* Hide Arrows In Bookmarks Sidebar */
 .sidebar-placesTree treechildren::-moz-tree-twisty {
-  padding-inline-end: 0 !important;
-  width: 0 !important;}
+padding-inline-end: 0 !important;
+width: 0 !important;}
 /* Bookmark Item Indention */
 .sidebar-placesTreechildren::-moz-tree-indentation {width: 8px !important;}
 /*Remove Dotted Outline Selecting Bookmarks*/
 treechildren::-moz-tree-row(current, focus) {
- outline-color: transparent !important;}
+outline-color: transparent !important;}
 
 :root {
 --arrowpanel-menuitem-padding: 5px !important;}
@@ -402,9 +411,9 @@ treechildren::-moz-tree-row(current, focus) {
 #appMenu-fxa-status2[fxastatus] > toolbarbutton::before,
 #appMenu-protonMainView > .panel-subview-body > toolbarbutton > image,
 #appMenu-mainView > .panel-subview-body > .subviewbutton > .toolbarbutton-icon{
-  fill: currentColor;
-  -moz-context-properties: fill;
-  margin-inline: 0 8px !important;}
+fill: currentColor;
+-moz-context-properties: fill;
+margin-inline: 0 8px !important;}
 #appMenu-new-tab-button2{ list-style-image: url("chrome://browser/skin/new-tab.svg") }
 #appMenu-new-window-button2{ list-style-image: url("chrome://browser/skin/window.svg") }
 #appMenu-new-private-window-button2{ list-style-image: url("chrome://browser/skin/privateBrowsing.svg") }
@@ -430,15 +439,15 @@ treechildren::-moz-tree-row(current, focus) {
 #appMenu-mainView > .panel-subview-body::after{content: ""; display: flex; border-bottom: 1px solid var(--panel-separator-color); margin: var(--panel-separator-margin);}
 
 /* Address Bar Buttons Retooled */
+#sidebar-button {margin-top: -2px !important;}
+#sidebar-button {list-style-image: url("Star.png") !important;}
+#home-button {fill: #DDDB6F !important;}
 #forward-button {display: none !important;}
 #back-button {fill: #ff666d !important;}
 #back-button:inactive {fill: #ff666d !important;}
-#sidebar-button {margin-left: 2px !important;}
-#sidebar-button {fill: #cb8bd0 !important;}
 #reload-button {fill: #eba563 !important;}
 #stop-reload-button {fill: #eba563 !important;}
 #stop-button {fill: #ff666d !important;}
-#home-button {fill: #8fe3af !important;}
 #stop-reload-button .toolbarbutton-animatable-image {fill: #eba563 !important;}
 #stop-button .toolbarbutton-animatable-image {fill: #ff666d !important;}
 #stop-reload-button .toolbarbutton-animatable-image {fill: #eba563 !important;}
@@ -449,16 +458,13 @@ treechildren::-moz-tree-row(current, focus) {
  visibility: visible !important;
  fill: #8fe3af !important;}
 #downloads-button[attention="success"] #downloads-indicator-icon {fill: #76d0eb !important;}
-#unified-extensions-button .toolbarbutton-icon {fill: #76d0eb !important;}
-#sidebar-button {list-style-image: url("Star.png") !important;}
-#home-button {list-style-image: url("Home.png") !important;}
-#downloads-button {padding-top: 3px !important;}
- 
+#unified-extensions-button .toolbarbutton-icon {fill: #76d0eb !important; padding-top: -5px !important;}
+#downloads-button {padding-top: 2px !important;}
+
 /* Remove Gradient Line App Menu */
 .PanelUI-subView {
-  & toolbarseparator.proton-zap::before {
-    border-image: none !important;}
+& toolbarseparator.proton-zap::before {
+border-image: none !important;}
 
 
-
-
+  
